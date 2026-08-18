@@ -1,0 +1,14 @@
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+        if len(s)!=len(t):
+            return False
+        sorted_s = "".join(sorted(s))
+        sorted_t = "".join(sorted(t))
+        i=0
+        for i in range(0,len(s)):
+            if sorted_t[i]!=sorted_s[i]:
+                return False
+        return True        
+
+
+
